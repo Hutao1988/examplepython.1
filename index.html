@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mik python</title>
+    <style>
+        body {
+            margin: 0;
+            background: #f7fafc;
+        }
+
+         h1, h2, h3 {
+            margin-bottom: 8px;
+        }
+
+        p {
+            margin: 4px 0;
+            line-height: 1.4;
+        }
+
+        .highlight {
+            background-color: azure;
+            font-weight: bold;
+        }
+
+        .box {
+            background: #1e1e2e;
+            color: aliceblue;
+            padding: 14px 18px;
+            border-radius: 8px;
+            margin: 12px 0;
+        } 
+
+        .code-box {
+            background: #c9c9ce;
+            color: black;
+            padding: 6px 16px;
+            border-radius: 8px;
+            margin: 12px 0;
+        }
+
+        .page {
+            max-width: 1700px;
+            margin: 0 auto;
+            padding: 24px 28px;
+        }
+
+        .next-btn {
+            background: #1e1e2e;
+            color: #fff;
+            padding: 8px 20px;
+            font-size: 14px;
+            font-weight: 500;
+
+            border-radius: 8px;
+            text-decoration: none;
+            margin: 12px 0 ;
+            display: block;
+            width: fit-content;
+        
+        }
+
+        .next-btn:hover {
+            background: #2a2a40;
+        }
+    </style>
+</head>
+<body>
+<div class="page">
+    
+    <h1><header>ขั้นตอนการเขียน python</header></h1>
+    <div>
+        <h2><header>1.สร้างโฟลเดอร์สำหรับการพัฒนา</header></h3>
+        <p>ใช้โปรเเกรมจัดการไฟล์หรือเทอร์มินัลเพื่อไปยังโฟลเดอร์ที่ต้องการเเละตรวจสอบให้เเน่ใจว่าเป็นโฟลเดอร์ที่คุณเข้าใช้งานเป็นประจำเเละจำได้ จากนั้นสร้างโฟลเดอร์ใหม่ชื่อ projects.</p>
+        
+        <h4>1.1 ผู้ใช้ macOS</h4>
+        <p>นี่อาจเป็นบัญชีผู้ใช้หรือ <span class="highlight"> Home </span> โฟลเดอร์ ของคุณ</p>
+
+        <h3>1.2 ผู้ใช้ Windows</h3>
+        <p>คุณอาจจะต้องการบันทึกไฟล์นี้ลงใน <span class="highlight">c: </span> ไดร์ฟ ของคุณ</p>
+
+        <h3>1.3 ผู้ใช้ Linux</h3>
+        <p>คุณอาจจะต้องการบันทึกไฟล์นี้ไว้ในโฟลเดอร์ผู้ใช้ของคุณภายใน <span class="highlight"> home </span> โฟลเดอร์ นั้น</p>
+
+        <p>ภายใน projects ไดเร็กทอรี ให้สร้างโฟลเดอร์ใหม่ชื่อ HelloWorld. ทุกสิ่งที่คุณเพิ่มลงในโฟลเดอร์จะเป็นส่วนหนึ่งของ HelloWorld โปรเจ็กต์ ของคุณ</p><br>
+        <hr>
+    </div>
+
+    <div>
+        <h2><header>2.เปิด Vs code</header></h2>
+        <a href="http://codecademy.com/resources/docs/general/terminal">เทอร์มินัล</a><br>
+        <p>2.1 เปลี่ยนไปยัง projects ไดเร็กทอรีนั้นโดยใช้cdคำสั่ง:</p>
+        
+        <div class="box">
+        <span class="title">cd projects</span>
+        </div>
+
+        <p>2.2 เปิด Vs code จาก projects ไดเร็กทอรีนั้นโดยใช้คำสั่งต่อไปนี้</p>
+       
+        <div class="box">
+        <span class="title">code .</span>
+        </div>
+
+        <div class="code-box">
+            <h4>หมายเหตุ:</h4>ขึ้นอยู่กับระบบปฏิบัติการ อาจมีขั้นตอนเพิ่มเติมบางอย่างที่จำเป็นใน<a href="https://code.visualstudio.com/docs/configure/command-line#_launching-from-command-line">การเรียกใช้ Vs code จากเทอร์มินัล</a><br>
+        </div>
+        <hr>
+    </div>
+    
+    <div>
+        <h2><header>3.เปิดโฟลเดอร์พัฒนาของคุณ</header></h2>
+        <p>คลิกที่ไอคอน"Explorer"ในเมนูด้านซ้าย เเล้วคลิกปุ่ม "เปิดโฟลเดอร์" จากนั้นเลือกโฟลเดอร์สำหรับพัฒนาโปรเเกรมของคุณ</p>
+        <p>โปรเเกรมจัดการไฟล์จะเปิดตัวจัดการไฟล์ขึ้นมา</p><br>
+
+        <p>ไปยัง<span class="highlight">HelloWorld</span>โฟลเดอร์ที่ต้องการเเล้วเลือก เปิด โฟลเดอร์จะเปิดขึ้นในบานหน้าต่างด้านข้างของ Vs code ในขั้นตอนนี้</p>
+        <p>โฟลเดอร์ไม่ควรมีเนื้อหาใดๆ เราจะเพิ่มไฟล์ในขั้นตอนต่อไป</p>
+        <hr>
+    </div>
+
+    <div>
+        <h2><header>4.เพิ่มไฟล์</header></h2>
+        <p>ก่อนที่จะเรียนรู้วิธีการเพิ่มไฟล์ลงในไฟลเดอร์โปรเจ็กต์ คุณจำเป็นต้องเข้าใจวัตถุประสงค์ของ<a href="https://www.codecademy.com/resources/docs/general/file-formats">รูปเเบบไฟล์</a>เสียก่อน<span class="highlight">html.</span></p>
+        <p>ในบานหน้าต่าง "Explorer" ของ Vs code ให่คลิกที่ชื่อโฟลเดอร์พัฒนาของคุณ คุณจะเห็นไอคอนสี่ไอคอนปรากฎขึ้นทางด้าน</p>
+
+        <p>ขวาของชื่อโฟลเดอร์ คลิกไอคอน "สร้างไฟล์ใหม่" พิมพ์ชื่อไฟล์ใหม่พร้อมนามสกุลไฟล์ที่ถูกต้อง(เช่น .NET , .NET .html , .css .NET Framework เเละ .csv .NET Framework)
+        <p>สิ่งสำคัญคือคุณต้องระบุ<a href="https://www.codecademy.com/resources/docs/general/file-paths">พาธไฟล์</a>ให้ถูกต้อง<span class="highlight">Enter</span></p>
+        <hr>  
+    </div>
+
+    <div>
+        <h2><header>5.เริ่มเขียนโค้ด</header></h2>
+        <p>คัดลอกเเละวางโค้ด HTML ต้นเเบบต่อไปนี้:</p>
+
+        <pre class="box"><code>
+&lt;html&gt;
+  &lt;head&gt;
+    &lt;title&gt;Hello World&lt;/title&gt;
+  &lt;/head&gt;
+
+  &lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+        <p>เพื่อลดโอกาสที่จะสูญเสียงานที่ยังไม่ได้บันทึก ให้บันทึกไฟล์ของคุณบ่อยๆ โดยใช้คุณสมบัติบันทึกอัตโนมัติ เเละติดตามการ</p>
+        <P>เปลี่ยนเเปลงด้วยระบบควบคุมเวอร์ชัน เช่น<a href="https://www.codecademy.com/resources/docs/git">Git</a>หากคุณรู้วิธีใช้งาน (ในการเปิดใช้งานบันทึกอัตโนมัติ ให้คลิกที่ ไฟล์" จากนั้น "บันทึกอัตโนมัติ" เมื่อเปิดใช้งานเเล้ว คุณจะเห็นเครื่องหมายถูกอยู่ข้่างๆ "บันทึกอัตโนมัติ" )</P><br>
+        
+        <h4>รูปเเบบไฟล์เเละการเน้นไวยากรณ์</h4>
+
+        <p>ไวยากรณ์คือชุดของกฎที่บอกถึงวิธีการเขียนโค้ดที่ถูกต้อง VS cpde เเละโปรเเกรมเเก้ไขข้อความอื่นๆ สามารถตีความรูปเเบบ</p>
+        <p>ไฟล์เเละให้การเน้นไวยากรณ์เฉพาะภาษาได้ เน้นไวยากรณ์เป็นเครื่องมือที่ทำให้โค้ดอ่านง่ายขึ้น ลองดูไฟล์ index.htmlของ</p>
+        <p>คุณ ข้อความเเละเเท็กมีสีต่างกันนี่คือวิธีที่VS codeเน้นไวยากรณ์ของไฟล์ .htnl ในเเต่ละภาษาใหม่ที่คุณเรียนรู้VS codeจะ</p>
+        <p>เน้นข้อความในลักษณะที่ทำให้โค้ดของคุณอ่านง่าย ซึ่งอาจเเตกต่างจากโปรเเกรมเเก้ไขข้อความอื่นๆ เเละอาจเเตกต่างจากวิธีที่</p>
+        <p>โค้ดของคุณถูกเน้นใน Codecademy ด้วย</p>
+
+        <h4>ตัวเลือกเพิ่มเติม: เปลี่ยนโทนสี</h4>
+
+        <p>เเม้ว่า VS code จะมีฟังก์ชันไฮไลต์ไวยากรณ์เริ่มต้นมาให้เเล้ว เเต่คุณอาจต้องการเปลี่ยนสีที่ใช้ก็ได้ ธีมสีที่ดีจะช่วยให้การอ่าน</p>
+        <p>โค้ดหลายบรรทัดนั้นสบายตามากขึ้น (ลองใช้ธีมสีเข้มที่มีความชัดตํ่า เช่น"Solarized Dark"หรือ"Dracula Dark")</p><br>
+        
+        <p>ในการทำเช่นนี้ให้เลือก"ธีมสี"จากหน้าต้อนรับเมื่อคุณเปิด VS code ครั้งเเรก หรือ คลิกที่"code"ในเเถบเมนูที่ด้านบนหน้า</p>
+        <p>ต่างเดสก์ท็อป จากนั้นคลิกที่"การตั้งค่า"ตามด้วย"ธีมสี"นอกจากนี้ คุณยังสามารถค้นหาธีมสีเพื่อติดตั้งได้โดยใช้เมนู "ส่วนขยาย"</p>
+        <hr>
+    </div>
+
+    <div>
+        <h2><header>6.เปิดดูไฟล์ HTML ของคุณในบราว์เซอร์</header></h2>
+        <p>ตอนนี้ไฟล์ของคุณพร้อมให้ดูในเว็บบราว์เซอร์เเล้ว ขั้นตอนต่อไปนี้ควรทำนอก VS code:</p><br>
+        <p>เข้าไปที่ index.html ไฟล์ในโฟลเดอร์ Hello World ของคุณโดยใช้โปรเเกรมจัดการไฟล์หรือเทอร์มินัล</p><br>
+        <p>ดับเบิ้ลคลิกหรือเปิด index.html หน้าเว็บควรจะเปิดขึ้นในเว็บบราว์เซอร์เริ่มต้นของคุณ ลองชื่นชมผลงานของคุณสักครู่</p>
+        <p>-คุณได้สร้างโปรเจ็กต์เเรกของคุณด้วย VS code เเล้ว</p>
+        <hr>
+    </div>
+    
+    <center><a href="examplepython.html" class="next-btn">ถัดไป</a></center>
+    
+
+
+</div>
+</body>
+</html>
